@@ -1,0 +1,52 @@
+Airline Passenger Data Analysis
+Project Overview
+
+This project focuses on analyzing airline passenger data using Python. The main objective is to explore passenger information, travel patterns, flight delays, and customer satisfaction through data analysis and visualization.
+
+DATASET
+ *Airline Passenger Dataset
+ *500 passenger records
+ *19 columns
+ *Includes passenger demographics, travel details, service ratings, delays, and satisfaction.
+
+TOOLS & TECHNOLOGY
+# Python
+#Google Colab
+# Pandas
+#NumPy
+# Matplotlib
+# Seaborn
+
+PROJECT TASKS
+1. Data Loading
+2. Data Cleaning
+3. Data Exploration
+4. Data Manipulation
+
+Analysis Performed
+
+- Passenger demographics analysis
+- Travel class distribution
+- Flight delay analysis
+- Passenger satisfaction analysis
+- Service rating analysis
+
+Project Structure
+- Dataset – Contains the airline passenger dataset.
+- Notebooks – Contains Python analysis notebooks.
+- Screenshots – Contains charts and visualization outputs.
+
+Project Status
+- Pandas – Completed
+- NumPy – Completed
+- Matplotlib – Completed
+- Seaborn – Completed
+
+
+
+Objective
+To develop practical data analytics skills and gain insights from airline passenger data using Python.
+
+
+Project Type: Data Analytics
+Created using: Python and Google Colab
